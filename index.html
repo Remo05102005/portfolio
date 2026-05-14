@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Remo | Creative Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated background -->
+    <div class="animated-background">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="gradient-shift"></div>
+    </div>
+
+    <!-- AI Assistant Easter Egg -->
+    <div class="ai-assistant-btn" id="aiAssistant" title="Claude Assistant">
+        <div class="ai-glow"></div>
+        <span class="ai-icon">🤖</span>
+    </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">Remo</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="badge-pulse"></span>
+                    Available for work
+                </div>
+                <h1 class="hero-title">
+                    <span class="gradient-text animated-gradient magic-text">Creative Developer</span>
+                    <br>
+                    <span class="highlight glow-text">& Digital Creator</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Building beautiful, functional experiences that captivate and inspire. 
+                    Specializing in modern web design and cutting-edge technology.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-pill">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-pill">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Satisfied Clients</span>
+                    </div>
+                    <div class="stat-pill">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">
+                        View My Work
+                        <span class="btn-icon">→</span>
+                    </button>
+                    <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                        Get In Touch
+                        <span class="btn-icon">✨</span>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <div class="card-content">
+                        <span class="card-icon">🚀</span>
+                        <p>Innovation</p>
+                    </div>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-content">
+                        <span class="card-icon">💻</span>
+                        <p>Technology</p>
+                    </div>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="card-content">
+                        <span class="card-icon">🎨</span>
+                        <p>Design</p>
+                    </div>
+                </div>
+                <div class="hero-gradient"></div>
+                <div class="rotating-orb"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a passionate developer with a keen eye for design and a love for creating exceptional digital experiences. 
+                        With expertise in modern web technologies, I transform ideas into stunning, functional products.
+                    </p>
+                    <p>
+                        My approach combines technical excellence with creative thinking, ensuring every project is not just built right, 
+                        but designed right. I believe in the power of beautiful code and thoughtful design working in harmony.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>3+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p>Client Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span class="placeholder-icon">🌟</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="section-underline"></div>
+            <div class="projects-grid">
+                <div class="project-card" data-project="1">
+                    <div class="project-image">
+                        <div class="image-bg gradient-1"></div>
+                        <div class="project-overlay"></div>
+                        <span class="project-icon">🌐</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>A full-featured e-commerce platform built with React and Node.js, featuring real-time inventory management and seamless checkout.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                        <button class="btn-link">
+                            <span>View Project</span>
+                            <span class="link-icon">→</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="2">
+                    <div class="project-image">
+                        <div class="image-bg gradient-2"></div>
+                        <div class="project-overlay"></div>
+                        <span class="project-icon">📱</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Mobile App Dashboard</h3>
+                        <p>An intuitive analytics dashboard for mobile applications with real-time data visualization and advanced filtering capabilities.</p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">D3.js</span>
+                            <span class="tag">Firebase</span>
+                        </div>
+                        <button class="btn-link">
+                            <span>View Project</span>
+                            <span class="link-icon">→</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="3">
+                    <div class="project-image">
+                        <div class="image-bg gradient-3"></div>
+                        <div class="project-overlay"></div>
+                        <span class="project-icon">🎯</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Design System</h3>
+                        <p>A comprehensive design system with reusable components, documentation, and guidelines for enterprise application development.</p>
+                        <div class="project-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">Web Components</span>
+                            <span class="tag">Storybook</span>
+                        </div>
+                        <button class="btn-link">
+                            <span>View Project</span>
+                            <span class="link-icon">→</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="4">
+                    <div class="project-image">
+                        <div class="image-bg gradient-4"></div>
+                        <div class="project-overlay"></div>
+                        <span class="project-icon">🤖</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>AI Chat Application</h3>
+                        <p>An intelligent chat application powered by modern AI, featuring natural language processing and context-aware responses.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">WebSocket</span>
+                        </div>
+                        <button class="btn-link">
+                            <span>View Project</span>
+                            <span class="link-icon">→</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="5">
+                    <div class="project-image">
+                        <div class="image-bg gradient-5"></div>
+                        <div class="project-overlay"></div>
+                        <span class="project-icon">🎬</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Content Management System</h3>
+                        <p>A powerful CMS built with Next.js, enabling content creators to manage and publish digital content effortlessly.</p>
+                        <div class="project-tags">
+                            <span class="tag">Next.js</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">PostgreSQL</span>
+                        </div>
+                        <button class="btn-link">
+                            <span>View Project</span>
+                            <span class="link-icon">→</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="6">
+                    <div class="project-image">
+                        <div class="image-bg gradient-6"></div>
+                        <div class="project-overlay"></div>
+                        <span class="project-icon">⚡</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Performance Optimization Tool</h3>
+                        <p>A sophisticated tool for analyzing and optimizing web application performance with real-time monitoring and insights.</p>
+                        <div class="project-tags">
+                            <span class="tag">Web Workers</span>
+                            <span class="tag">WebAssembly</span>
+                            <span class="tag">Cloud</span>
+                        </div>
+                        <button class="btn-link">
+                            <span>View Project</span>
+                            <span class="link-icon">→</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-title">Frontend</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">React</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Vue.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">TypeScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CSS/SCSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 92%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-title">Backend</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Node.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 82%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Database Design</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">REST APIs</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-title">Design & Tools</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Figma</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">UI/UX Design</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 87%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Git & DevOps</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 84%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Cloud Services</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Work Together</h2>
+            <p class="section-subtitle">Have a project in mind? Let's create something amazing together.</p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+
+            <div class="social-links">
+                <a href="#" class="social-link">
+                    <span class="social-icon">🐙</span> GitHub
+                </a>
+                <a href="#" class="social-link">
+                    <span class="social-icon">💼</span> LinkedIn
+                </a>
+                <a href="#" class="social-link">
+                    <span class="social-icon">🐦</span> Twitter
+                </a>
+                <a href="#" class="social-link">
+                    <span class="social-icon">📧</span> Email
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Remo. All rights reserved. Crafted with passion and powered by innovation.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
